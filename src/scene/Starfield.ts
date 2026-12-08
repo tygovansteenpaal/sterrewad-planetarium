@@ -3,7 +3,6 @@ import { AdditiveBlending, BufferAttribute, BufferGeometry, Points, PointsMateri
 const COUNT = 2400
 const DEPTH = 600
 
-/** Points that fly towards the camera; the speed follows how fast the visitor scrolls. */
 export class Starfield {
   readonly points: Points
   private readonly positions: Float32Array
@@ -20,7 +19,6 @@ export class Starfield {
   }
 
   private reset(i: number, z = -DEPTH) {
-    // Spread in a wide tube so the centre stays readable.
     const angle = Math.random() * Math.PI * 2
     const radius = 30 + Math.random() * 260
     this.positions[i * 3] = Math.cos(angle) * radius

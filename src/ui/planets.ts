@@ -1,6 +1,5 @@
 import type { Planet } from '../data/planets'
 
-/** Builds one full screen section per planet; the 3D planet sits on the opposite side of the text. */
 export function renderPlanets(root: HTMLElement, planets: Planet[]) {
   root.innerHTML = planets
     .map(
@@ -22,7 +21,6 @@ export function renderPlanets(root: HTMLElement, planets: Planet[]) {
     .join('')
 }
 
-/** Calls back with the index of the planet section in the middle of the screen, or null. */
 export function watchPlanets(root: HTMLElement, onChange: (index: number | null) => void) {
   let current: number | null = null
   const sections = [...root.querySelectorAll<HTMLElement>('.planet')]

@@ -9,7 +9,6 @@ a { color: inherit; text-decoration: none; }
 #sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; }
 main, footer { position: relative; z-index: 2; }
 
-/* Header */
 header { position: fixed; top: 0; left: 0; right: 0; height: 74px; display: flex; align-items: center; justify-content: center; z-index: 20; }
 .brand { display: flex; align-items: center; gap: 14px; }
 .brand img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; mix-blend-mode: screen; }
@@ -27,7 +26,6 @@ header { position: fixed; top: 0; left: 0; right: 0; height: 74px; display: flex
 @keyframes eq { 50% { height: 14px; } }
 .speed { position: fixed; left: 20px; bottom: 18px; z-index: 20; font-size: 11px; letter-spacing: .2em; opacity: .7; font-variant-numeric: tabular-nums; }
 
-/* Hero */
 .hero { height: 100vh; position: relative; }
 .hero h1 { position: absolute; font-weight: 200; font-size: clamp(48px,8vw,140px); letter-spacing: -.02em; line-height: 1; }
 .hero h1.a { left: 8vw; top: 24vh; }
@@ -36,7 +34,6 @@ header { position: fixed; top: 0; left: 0; right: 0; height: 74px; display: flex
 .cta { position: absolute; right: 8vw; bottom: 16vh; background: #fff; color: #000; border: 0; padding: 18px 34px; font: 600 12px 'Inter', sans-serif; letter-spacing: .12em; cursor: pointer; transition: background .3s, color .3s; }
 .cta:hover { background: #8ec5ff; }
 
-/* Planets */
 .planet { min-height: 110vh; display: flex; align-items: center; padding: 0 8vw; }
 .planet.right { justify-content: flex-end; }
 .planet .copy { max-width: 460px; opacity: 0; transform: translateY(40px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); }
@@ -49,7 +46,6 @@ header { position: fixed; top: 0; left: 0; right: 0; height: 74px; display: flex
 .planet dt { font-size: 10px; letter-spacing: .18em; text-transform: uppercase; opacity: .6; }
 .planet dd { font-size: 18px; font-weight: 400; margin-top: 6px; }
 
-/* Shows */
 .shows { padding: 20vh 8vw; }
 .shows h2, .visit h2 { font-weight: 200; font-size: clamp(40px,5vw,80px); margin-bottom: 40px; }
 .shows ul { list-style: none; border-top: 1px solid rgba(255,255,255,.2); }
@@ -59,7 +55,6 @@ header { position: fixed; top: 0; left: 0; right: 0; height: 74px; display: flex
 .shows p { opacity: .75; line-height: 1.5; }
 .shows span { text-align: right; font-size: 12px; letter-spacing: .14em; opacity: .7; }
 
-/* Visit */
 .visit { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 24px; padding: 10vh 8vw 20vh; align-items: end; }
 .visit img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
 .visit figure:first-child img { aspect-ratio: 4/3; }

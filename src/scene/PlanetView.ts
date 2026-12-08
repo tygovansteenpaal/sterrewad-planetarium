@@ -5,7 +5,6 @@ import {
 import type { Planet } from '../data/planets'
 import { paintPlanet } from './planetTexture'
 
-/** One sphere that changes its look to the planet currently in view. */
 export class PlanetView {
   readonly group = new Group()
   private readonly sphere: Mesh<SphereGeometry, MeshStandardMaterial>
@@ -35,7 +34,6 @@ export class PlanetView {
     planets.forEach((p, i) => this.textures.set(p.name, paintPlanet(p, i * 97)))
   }
 
-  /** Show a planet on the left or right; null hides the sphere. */
   show(index: number | null) {
     if (index === null) {
       this.pending = undefined
@@ -49,7 +47,6 @@ export class PlanetView {
 
   update(dt: number) {
     const s = this.group.scale.x
-    // Swap the look once the old planet has shrunk away, then grow back.
     if (this.pending && s < 0.05) {
       const p = this.pending
       this.sphere.material.map = this.textures.get(p.name)!
@@ -57,7 +54,6 @@ export class PlanetView {
       this.halo.material.color = new Color(p.glow)
       this.rings.visible = !!p.rings
       this.group.position.x = this.targetX
-      // On phones the planet sits above the text instead of beside it.
       this.group.position.y = innerWidth < 760 ? 16 : 0
       this.targetScale = 1
       this.pending = undefined

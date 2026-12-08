@@ -3,7 +3,6 @@ import type { Planet } from '../data/planets'
 import { PlanetView } from './PlanetView'
 import { Starfield } from './Starfield'
 
-/** Background scene: warp starfield plus the planet that is in view. */
 export class Scene {
   readonly stars = new Starfield()
   readonly planet: PlanetView
@@ -38,7 +37,6 @@ export class Scene {
   private resize() {
     this.renderer.setSize(innerWidth, innerHeight, false)
     this.camera.aspect = innerWidth / innerHeight
-    // Pull back on narrow screens so the planet fits.
     this.camera.position.z = innerWidth < 760 ? 80 : innerWidth < 1200 ? 60 : 48
     this.camera.updateProjectionMatrix()
   }

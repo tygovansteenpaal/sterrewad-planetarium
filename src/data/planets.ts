@@ -1,4 +1,3 @@
-// Planet figures from the NASA planetary fact sheet (rounded).
 
 export interface Planet {
   name: string
@@ -8,7 +7,6 @@ export interface Planet {
   rotation: string
   year: string
   fact: string
-  /** Colours used to paint the procedural texture, from base to detail. */
   palette: string[]
   banded: boolean
   rings?: boolean

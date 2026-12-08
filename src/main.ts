@@ -19,7 +19,6 @@ $('show-list').innerHTML = shows
   .join('')
 $<HTMLAnchorElement>('repo').href = repo
 
-// Warp speed follows scroll velocity, shown as a fraction of light speed for fun.
 const speedLabel = $('speed')
 let lastY = scrollY
 let velocity = 0
@@ -30,7 +29,6 @@ setInterval(() => {
   speedLabel.textContent = `WARP ${(scene.stars.speed / 22.6).toFixed(2)} C`
 }, 50)
 
-// The aurora photo fades in once you leave the hero.
 const aurora = $('aurora')
 addEventListener('scroll', () => {
   aurora.style.opacity = String(Math.min(0.5, Math.max(0, (scrollY - innerHeight * 0.3) / innerHeight) * 0.5))

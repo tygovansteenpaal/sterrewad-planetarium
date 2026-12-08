@@ -1,7 +1,6 @@
 import { CanvasTexture, SRGBColorSpace } from 'three'
 import type { Planet } from '../data/planets'
 
-/** Seeded random so every planet looks the same on every visit. */
 function random(seed: number) {
   return () => {
     seed = (seed * 16807) % 2147483647
@@ -9,7 +8,6 @@ function random(seed: number) {
   }
 }
 
-/** Paints an equirectangular texture: soft bands for giants, craters and patches for rocky planets. */
 export function paintPlanet(planet: Planet, seed: number): CanvasTexture {
   const w = 1024
   const h = 512

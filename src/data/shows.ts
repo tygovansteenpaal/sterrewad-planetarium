@@ -1,4 +1,3 @@
-// Sterrewad is a fictional planetarium. Shows and times are invented.
 
 export const shows = [
   { time: '19:30', title: 'Tour of the planets', length: '40 min', about: 'Fly past all eight planets, from Mercury to Neptune, under the full dome.' },

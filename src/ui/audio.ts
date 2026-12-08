@@ -1,4 +1,3 @@
-/** A soft generated drone, so the page needs no audio files. Starts only after a click. */
 export function setupAudio(button: HTMLButtonElement) {
   let ctx: AudioContext | undefined
   let gain: GainNode | undefined
