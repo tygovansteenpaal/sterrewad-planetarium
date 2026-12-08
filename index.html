@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noorderlicht Planetarium</title>
+    <meta name="description" content="A fictional planetarium on the Wadden coast. A trip past all eight planets, built with Three.js." />
+    <link rel="icon" href="/noorderlicht-planetarium/images/nl-logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="aurora-wrap" aria-hidden="true"><div class="aurora" id="aurora"></div></div>
+    <canvas id="sky" aria-hidden="true"></canvas>
+
+    <header>
+      <a class="brand" href="#top">
+        <img src="/noorderlicht-planetarium/images/nl-logo.jpg" alt="Noorderlicht Planetarium logo" />
+        <span class="sep"></span>
+        <span class="name"><b>NOORDERLICHT</b><small>PLANETARIUM</small></span>
+      </a>
+      <div class="right">
+        <a href="#shows">SHOWS</a><span class="div"></span><a href="#visit">VISIT</a><span class="div"></span>
+        <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Ambient sound"><i></i><i></i><i></i><i></i></button>
+      </div>
+    </header>
+    <div class="speed" id="speed">WARP 0.02 C</div>
+
+    <main>
+      <section class="hero" id="top">
+        <h1 class="a">Noorderlicht</h1>
+        <h1 class="b">Planetarium</h1>
+        <p>Eight planets, one dome, on the edge of the Wadden Sea.<br />Scroll to leave Earth behind.</p>
+        <button class="cta" id="start" type="button">START THE JOURNEY</button>
+      </section>
+
+      <div id="planets"></div>
+
+      <section class="shows" id="shows">
+        <h2 class="fade">Tonight under the dome</h2>
+        <ul id="show-list"></ul>
+      </section>
+
+      <section class="visit" id="visit">
+        <figure class="fade"><img src="/noorderlicht-planetarium/images/nl-dome.jpg" alt="Audience under a planetarium dome" loading="lazy" /><figcaption>The dome</figcaption></figure>
+        <figure class="fade"><img src="/noorderlicht-planetarium/images/nl-telescope.jpg" alt="Telescope inside an observatory" loading="lazy" /><figcaption>The telescope</figcaption></figure>
+        <div class="fade">
+          <h2>Visit</h2>
+          <p>Open every evening from sunset. On clear nights the telescope on the dike is open to everyone after the last show.</p>
+          <p class="small">Noorderlicht is a fictional planetarium. The shows are part of the concept; the planet figures are real and come from NASA.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Concept site by Tygo van Steenpaal, built with Three.js</span>
+      <a id="repo" target="_blank" rel="noopener">Source on GitHub →</a>
+      <span>Images generated with Higgsfield</span>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

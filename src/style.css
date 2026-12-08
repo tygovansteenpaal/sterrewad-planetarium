@@ -1,0 +1,89 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
+body { background: #000; color: #fff; font-family: 'Inter', sans-serif; font-weight: 300; }
+a { color: inherit; text-decoration: none; }
+
+.aurora-wrap { position: fixed; inset: 0; overflow: hidden; z-index: 0; }
+.aurora { position: absolute; inset: 0; background: url(/noorderlicht-planetarium/images/nl-aurora.jpg) center / cover; opacity: 0; transition: opacity .2s linear; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; }
+main, footer { position: relative; z-index: 2; }
+
+/* Header */
+header { position: fixed; top: 0; left: 0; right: 0; height: 74px; display: flex; align-items: center; justify-content: center; z-index: 20; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; mix-blend-mode: screen; }
+.brand .sep { width: 1px; height: 40px; background: rgba(255,255,255,.4); }
+.brand .name { font-size: 20px; letter-spacing: .08em; line-height: 1; }
+.brand .name b { font-weight: 600; }
+.brand .name small { display: block; font-size: 12px; letter-spacing: .3em; margin-top: 4px; }
+.right { position: absolute; right: 20px; display: flex; align-items: center; gap: 18px; font-size: 11px; font-weight: 600; letter-spacing: .06em; }
+.right a:hover { opacity: .6; }
+.right .div { width: 1px; height: 30px; background: rgba(255,255,255,.25); }
+.sound { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); display: flex; align-items: center; justify-content: center; gap: 2px; cursor: pointer; background: rgba(255,255,255,.04); }
+.sound i { width: 2px; background: #fff; height: 4px; border-radius: 1px; }
+.sound.on i { animation: eq 1s infinite ease-in-out; }
+.sound.on i:nth-child(2) { animation-delay: .2s; } .sound.on i:nth-child(3) { animation-delay: .4s; } .sound.on i:nth-child(4) { animation-delay: .1s; }
+@keyframes eq { 50% { height: 14px; } }
+.speed { position: fixed; left: 20px; bottom: 18px; z-index: 20; font-size: 11px; letter-spacing: .2em; opacity: .7; font-variant-numeric: tabular-nums; }
+
+/* Hero */
+.hero { height: 100vh; position: relative; }
+.hero h1 { position: absolute; font-weight: 200; font-size: clamp(48px,8vw,140px); letter-spacing: -.02em; line-height: 1; }
+.hero h1.a { left: 8vw; top: 24vh; }
+.hero h1.b { right: 8vw; top: calc(24vh + 1.1em); font-size: clamp(48px,8vw,140px); }
+.hero p { position: absolute; left: 8vw; bottom: 18vh; font-size: 16px; line-height: 1.6; opacity: .8; }
+.cta { position: absolute; right: 8vw; bottom: 16vh; background: #fff; color: #000; border: 0; padding: 18px 34px; font: 600 12px 'Inter', sans-serif; letter-spacing: .12em; cursor: pointer; transition: background .3s, color .3s; }
+.cta:hover { background: #8ec5ff; }
+
+/* Planets */
+.planet { min-height: 110vh; display: flex; align-items: center; padding: 0 8vw; }
+.planet.right { justify-content: flex-end; }
+.planet .copy { max-width: 460px; opacity: 0; transform: translateY(40px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); }
+.planet.in .copy { opacity: 1; transform: none; }
+.planet small { font-size: 11px; letter-spacing: .24em; opacity: .7; }
+.planet h2 { font-weight: 200; font-size: clamp(56px,7vw,110px); line-height: 1; margin: 14px 0 20px; }
+.planet p { font-size: 17px; line-height: 1.6; opacity: .85; margin-bottom: 30px; }
+.planet dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.15); }
+.planet dl div { background: rgba(0,0,0,.55); padding: 14px 16px; backdrop-filter: blur(6px); }
+.planet dt { font-size: 10px; letter-spacing: .18em; text-transform: uppercase; opacity: .6; }
+.planet dd { font-size: 18px; font-weight: 400; margin-top: 6px; }
+
+/* Shows */
+.shows { padding: 20vh 8vw; }
+.shows h2, .visit h2 { font-weight: 200; font-size: clamp(40px,5vw,80px); margin-bottom: 40px; }
+.shows ul { list-style: none; border-top: 1px solid rgba(255,255,255,.2); }
+.shows li { display: grid; grid-template-columns: 120px 1fr 100px; gap: 24px; align-items: center; padding: 26px 0; border-bottom: 1px solid rgba(255,255,255,.2); background: rgba(0,0,0,.4); }
+.shows time { font-size: 28px; font-weight: 200; font-variant-numeric: tabular-nums; }
+.shows b { display: block; font-weight: 400; font-size: 24px; margin-bottom: 6px; }
+.shows p { opacity: .75; line-height: 1.5; }
+.shows span { text-align: right; font-size: 12px; letter-spacing: .14em; opacity: .7; }
+
+/* Visit */
+.visit { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 24px; padding: 10vh 8vw 20vh; align-items: end; }
+.visit img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+.visit figure:first-child img { aspect-ratio: 4/3; }
+.visit figcaption { margin-top: 10px; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; opacity: .7; }
+.visit p { line-height: 1.7; opacity: .85; margin-bottom: 18px; }
+.visit .small { font-size: 13px; opacity: .6; }
+
+.fade { opacity: 0; transform: translateY(30px); transition: opacity 1s, transform 1s cubic-bezier(.2,.7,.2,1); }
+.fade.in { opacity: 1; transform: none; }
+
+footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 30px 8vw 50px; font-size: 12px; letter-spacing: .08em; opacity: .75; }
+footer a:hover { opacity: .6; }
+
+@media (max-width: 760px) {
+  header { justify-content: flex-start; padding-left: 18px; }
+  .right a, .right .div { display: none; }
+  .brand { gap: 10px; } .brand img { width: 36px; height: 36px; } .brand .sep { height: 32px; }
+  .brand .name { font-size: 15px; } .brand .name small { font-size: 10px; }
+  .hero h1.a { left: 6vw; } .hero h1.b { right: 6vw; }
+  .hero p { left: 6vw; right: 6vw; bottom: 26vh; }
+  .cta { left: 6vw; right: 6vw; bottom: 12vh; }
+  .planet, .planet.right { justify-content: center; align-items: flex-end; padding: 0 6vw 8vh; }
+  .planet p { font-size: 15px; margin-bottom: 20px; }
+  .shows li { grid-template-columns: 70px 1fr; } .shows span { display: none; }
+  .shows time { font-size: 20px; }
+  .visit { grid-template-columns: 1fr; padding: 10vh 6vw; }
+}
