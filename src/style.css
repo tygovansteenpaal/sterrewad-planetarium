@@ -5,7 +5,7 @@ body { background: #000; color: #fff; font-family: 'Inter', sans-serif; font-wei
 a { color: inherit; text-decoration: none; }
 
 .aurora-wrap { position: fixed; inset: 0; overflow: hidden; z-index: 0; }
-.aurora { position: absolute; inset: 0; background: url(/noorderlicht-planetarium/images/nl-aurora.jpg) center / cover; opacity: 0; transition: opacity .2s linear; }
+.aurora { position: absolute; inset: 0; background: url(/sterrewad-planetarium/images/nl-aurora.jpg) center / cover; opacity: 0; transition: opacity .2s linear; }
 #sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; }
 main, footer { position: relative; z-index: 2; }
 

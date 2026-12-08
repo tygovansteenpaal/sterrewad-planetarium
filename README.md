@@ -1,10 +1,10 @@
-# Noorderlicht Planetarium
+# Sterrewad Planetarium
 
-A concept site for **Noorderlicht**, a fictional planetarium on the edge of the Wadden Sea. Scroll from Earth to Neptune through a warp speed starfield while each planet appears in 3D.
+A concept site for **Sterrewad**, a fictional planetarium on the edge of the Wadden Sea. Scroll from Earth to Neptune through a warp speed starfield while each planet appears in 3D.
 
-**Live:** https://tygovansteenpaal.github.io/noorderlicht-planetarium/
+**Live:** https://tygovansteenpaal.github.io/sterrewad-planetarium/
 
-![Noorderlicht Planetarium](public/images/nl-aurora.jpg)
+![Sterrewad Planetarium](public/images/nl-aurora.jpg)
 
 The planetarium and its shows are made up. The planet figures are real, rounded from the NASA planetary fact sheet.
 
